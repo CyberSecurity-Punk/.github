@@ -1,6 +1,13 @@
 <div align="center">
   <img src="CyberSecurity-Punk/CyberSecurity-Punk" alt="BunnyCode Cybersecurity Logo" width="140" />
   <h1>Welcome to BunnyCode Cybersecurity (@CyberSecurity-Punk)</h1>
+
+  ![License: MIT](https://shields.io)
+  ![Open Source](https://shields.io)
+  ![PRs Welcome](https://shields.io)
+  ![Python](https://shields.io)
+  ![Focus](https://shields.io)
+  ![Status](https://shields.io)
 </div>
 
 **BunnyCode Cybersecurity** is an open-source security community based in India, dedicated to building practical cybersecurity tools, reconnaissance utilities, and defensive automation scripts. Our goal is to bring together developers, security researchers, and learners to create accessible tools that solve real-world security challenges.
@@ -10,6 +17,10 @@
 - **Reconnaissance & Scanning:** Building automated recon tools (such as **AutoRecon**) to streamline asset discovery and enumeration.
 - **Security Automation:** Developing Python scripts and workflows to speed up repetitive security tasks.
 - **Open Collaboration:** Providing a welcoming space for builders of all skill levels to learn by shipping real code.
+
+## Topics & Tags
+
+`#cybersecurity` `#mit-license` `#open-source` `#python` `#reconnaissance` `#infosec` `#security-tools` `#automation` `#ethical-hacking` `#good-first-issue`
 
 ## How to Contribute
 
