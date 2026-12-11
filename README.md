@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="BunnyCode Cybersecurity Logo" width="140" />
+  <img src="CyberSecurity-Punk/CyberSecurity-Punk" alt="BunnyCode Cybersecurity Logo" width="140" />
   <h1>Welcome to BunnyCode Cybersecurity (@CyberSecurity-Punk)</h1>
 </div>
 
