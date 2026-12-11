@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="CyberSecurity-Punk/CyberSecurity-Punk" alt="BunnyCode Cybersecurity Logo" width="140" />
+  <img src="[CyberSecurity-Punk/CyberSecurity-Pun](https://github.com/CyberSecurity-Punk/.github/blob/main/profile/BunnyCode's%20Official%20Logo.jpg)k" alt="BunnyCode Cybersecurity Logo" width="140" />
   <h1>Welcome to BunnyCode Cybersecurity (@CyberSecurity-Punk)</h1>
 
   ![License: MIT](https://shields.io)
